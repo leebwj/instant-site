@@ -7,8 +7,8 @@
     <meta name="color-scheme" content="dark" />
     <title>INSTANT*</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Crect x='-50' y='-50' width='100' height='100' fill='%230f0f11'/%3E%3Cg fill='%23f0f0f4' transform='scale(.8)'%3E%3Cpath d='M-6 -3-9.5-44Q0-50 9.5-44L6-3Z'/%3E%3Cpath d='M-6 -3-9.5-44Q0-50 9.5-44L6-3Z' transform='rotate(72)'/%3E%3Cpath d='M-6 -3-9.5-44Q0-50 9.5-44L6-3Z' transform='rotate(144)'/%3E%3Cpath d='M-6 -3-9.5-44Q0-50 9.5-44L6-3Z' transform='rotate(216)'/%3E%3Cpath d='M-6 -3-9.5-44Q0-50 9.5-44L6-3Z' transform='rotate(288)'/%3E%3Ccircle r='8'/%3E%3C/g%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="/instant-site/assets/index-Dn97mOqf.js"></script>
-    <link rel="stylesheet" crossorigin href="/instant-site/assets/index-Lg4VauG4.css">
+    <script type="module" crossorigin src="/instant-site/assets/index-DYr4GAia.js"></script>
+    <link rel="stylesheet" crossorigin href="/instant-site/assets/index-DamBaGSF.css">
   </head>
   <body data-phase="IDLE" data-tiles="0" data-view="ask" data-list="closed">
     <a class="skip-link" href="#main">Skip to the conversation</a>
@@ -109,7 +109,7 @@
                       <p id="notes-caption" class="caption notes-caption"></p>
                     </section>
                     <section class="panel-block" aria-labelledby="picture-title">
-                      <h3 id="picture-title" class="block-title">The bigger picture</h3>
+                      <h3 id="picture-title" class="block-title">Research about AI</h3>
                       <div id="picture-link" class="picture-link" hidden></div>
                       <div id="source-list" class="cards"></div>
                     </section>
@@ -199,27 +199,26 @@
     <dialog id="labels" aria-labelledby="labels-heading">
       <div class="dialog-heading"><p class="wordmark">INSTANT</p><button id="labels-close" class="outlined">Close</button></div>
       <h2 id="labels-heading">What the labels mean</h2>
-      <p>Each object opens notes about your answer and cards about AI in general. Every line carries a label. The label says where that one line comes from. It does not say whether your answer is right.</p>
+      <p>Every line in the footnote has one mark. The mark says where that line comes from.</p>
       <dl id="labels-key" class="label-key"></dl>
-      <p>The map uses the same marks for its leaves. A filled leaf has something behind it, an outline leaf was not checked, and a dashed leaf is not known.</p>
+      <p>The map uses the same marks. Its dots are tokens: open where the AI read, filled where it wrote.</p>
     </dialog>
 
     <dialog id="about" aria-labelledby="about-heading">
       <div class="dialog-heading"><p class="wordmark">INSTANT</p><button id="about-close" class="outlined">Close</button></div>
       <h2 id="about-heading">What an instant answer hides</h2>
       <p>INSTANT* is a hands-on installation by Brian Lee, made for DSGN 3030. You ask a question and get an answer first. Then four old storage objects open what the answer left out: BEFORE, DURING, AFTER and UNKNOWN. The footnote keeps growing until it is as big as the answer.</p>
-      <p>Each object opens two parts. “About your answer” is about your own question: what was recorded in your visit, like how long you waited, and notes the AI wrote about your answer in a second request. Notes the AI wrote are not proof, and they can be wrong. “The bigger picture” holds cards about AI in general, most of them from a published source and all of them checked against it. With its notes, the AI picks the cards that fit your question from that set and writes one line on why the first one fits; that line is labeled as AI-written. Every row and card carries one of five labels that says how it is known.</p>
+      <p>Each object opens two parts. “About your answer” is about your own question: what this screen measured during your visit, like how long you waited, and the AI’s own notes about its answer, written in a second request. The AI’s notes are not proof, and they can be wrong. “Research about AI” holds cards about AI in general, each checked against its source. The AI did not use them to write your answer: with its notes it only picks the cards that fit your question and writes one line on why the first one fits, labeled as its own note. Every row and card carries one of five labels that says where that line comes from.</p>
       <h3>How to read the map</h3>
       <ul class="rules">
         <li>The map grows from the asterisk. What the AI read runs left, what it wrote runs up, what its notes took runs right, and what is not known hangs below.</li>
         <li>Each dot stands for a set number of tokens, which are pieces of words. An open dot was read by the AI. A filled dot was written by it.</li>
         <li>Each line of dots is in the order the tokens were counted, starting at the asterisk. Every line uses the same spacing, so a longer line means more tokens.</li>
-        <li>Each line of dots ends in a small ring. Past the ring it splits like a river: first into one stream for each way of knowing, then into one branch for each row and card in the panel, each ending in its leaf. A leaf is about that whole step, never about one dot.</li>
-        <li>A filled leaf on a solid branch has something behind it: it was recorded in your visit, or it comes from a published source. An outline leaf on a thin branch has nothing behind it: the AI wrote it, or it is an estimate or an example. A dashed leaf on a dashed branch is not known.</li>
+        <li>Each line of dots ends in a small ring. Past the ring it splits like a river: first by kind of label, then into one branch for each row and card in the panel. Each branch ends in its label’s mark, which is about that whole step, never about one dot.</li>
+        <li>The five marks: a filled square is measured here, a star is research about AI, a leaf is the AI’s own note, a triangle is an estimate or example, and a dashed diamond is unknown.</li>
         <li>A line bends once for each of its rows. The more of them have nothing behind them, the wider it swings and the further it leans down toward what is not known. Lines never cross.</li>
         <li>Nothing was counted for what is not known, so its branches start at the asterisk, with no dots.</li>
-        <li>A star is a published document that a card uses. Each document is drawn once, so two arcs into one star mean two cards use the same document.</li>
-        <li>A line grows when you open its object, at the speed the AI really worked, with its newest dots highlighted. After that the map is still.</li>
+                <li>A line grows when you open its object, at the speed the AI really worked, with its newest dots highlighted. After that the map is still.</li>
       </ul>
       <p>The map cannot show the data, the workers or the machines behind your answer.</p>
       <h3 id="label-heading" tabindex="-1">How to read the labels</h3><dl id="label-key" class="label-key"></dl>
