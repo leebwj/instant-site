@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>INSTANT* Visitor guide</title>
+<style>
+@page { size: Letter; margin: 16mm; }
+* { box-sizing: border-box; }
+body { max-width: 760px; margin: 32px auto; padding: 24px; font: 17px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; color: #111; background: #fff; }
+header { border-bottom: 2px solid; padding-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 44px; font-weight: 800; letter-spacing: -.05em; margin: 0; line-height: 1; }
+h2 { font-size: 46px; line-height: 1; letter-spacing: -.045em; font-weight: 750; margin: 30px 0 14px; }
+p { margin: 0 0 16px; }
+.lead { font-size: 21px; max-width: 26em; }
+ol { list-style: none; margin: 26px 0 0; padding: 0; border-top: 1px solid #111; counter-reset: step; }
+ol li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; border-bottom: 1px solid #111; padding: 14px 0; }
+ol li::before { content: counter(step); font-size: 28px; font-weight: 750; line-height: 1.1; }
+ol p { margin: 0; }
+.objects { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 26px 0; }
+.objects div { border: 1px solid #d9d9d9; padding: 12px; }
+.objects img { display: block; width: 100%; height: 96px; object-fit: contain; margin-bottom: 10px; }
+.objects strong { display: block; font-size: 14px; letter-spacing: .02em; }
+.objects p { font-size: 14px; line-height: 1.4; margin: 3px 0 0; }
+footer { border-top: 1px solid; margin-top: 24px; padding-top: 14px; font-size: 13px; }
+footer p { margin-bottom: 8px; }
+button { font: inherit; font-weight: 600; padding: 9px 16px; background: #fff; color: #111; border: 2px solid; cursor: pointer; }
+:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
+@media print { body { margin: 0; padding: 0; font-size: 14px; } button { display: none; } h2 { font-size: 40px; margin-top: 18px; } .objects img { height: 84px; } }
+@media (max-width: 560px) { body { margin: 0; padding: 18px; } h2 { font-size: 36px; } .objects { grid-template-columns: repeat(2, 1fr); } }
+</style></head><body>
+<header><h1>INSTANT*</h1><button onclick="window.print()">Print this guide</button></header>
+<h2>An answer is only the beginning.</h2>
+<p class="lead">Ask the screen anything. Then pick up an object and see what the answer left out.</p>
+<ol>
+<li><p><strong>Ask.</strong><br>Type a short question and press Enter. The answer arrives in a few seconds with a small asterisk beside it.</p></li>
+<li><p><strong>Lift an object.</strong><br>Press Turn on camera beside the answer. Take the object it names from the table and hold it inside the box, lettering toward the camera, until it opens.</p></li>
+<li><p><strong>Read what it opens.</strong><br>The first part, About your answer, holds what was recorded in your visit and what the AI wrote about your answer. The second part, The bigger picture, holds cards about AI in general, most of them from a published source, picked for your question. The asterisk grows with each object.</p></li>
+<li><p><strong>Ask again.</strong><br>New question, under the conversation, clears the screen for the next person.</p></li>
+</ol>
+<div class="objects">
+<div><img src="icons/before.svg" alt=""><strong>BEFORE</strong><p>Floppy disk. What had to exist before you asked.</p></div>
+<div><img src="icons/during.svg" alt=""><strong>DURING</strong><p>SD card. What ran while you waited.</p></div>
+<div><img src="icons/after.svg" alt=""><strong>AFTER</strong><p>USB drive. What happens once you use it.</p></div>
+<div><img src="icons/unknown.svg" alt=""><strong>UNKNOWN</strong><p>Folder. What nobody here can see.</p></div>
+</div>
+<p><strong>The camera will not open an object?</strong> Press “Open it without the camera” under the next object. It opens the same notes and cards.</p>
+<footer>
+<p>The camera picture stays in this browser and is not recorded. New question clears the screen and turns the camera off.</p>
+<p>Every row and card has one of five labels that says how it is known: Recorded in your visit, From a published source, AI-written, not checked, Estimate or example, or Not known. Rows the AI wrote are not proof. The cards under “The bigger picture” come from one set checked against its sources; the AI only chooses which of them fit your question. Sources are under Settings, About and sources, in the list that opens from the top left of the screen.</p>
+<span>INSTANT* by Brian Lee, DSGN 3030, 2026</span>
+</footer>
+</body></html>

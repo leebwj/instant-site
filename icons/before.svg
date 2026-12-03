@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 100" role="img" aria-label="Floppy disk">
+  <path d="M4 4H82L92 14V96H4Z" fill="#aa836b" stroke="#000" stroke-opacity=".22" stroke-linejoin="round"/>
+  <rect x="30" y="4" width="34" height="25" fill="#000" fill-opacity=".14"/>
+  <rect x="41" y="8" width="11" height="16" rx="1" fill="#000" fill-opacity=".45"/>
+  <rect x="17" y="55" width="62" height="33" fill="#000" fill-opacity=".07" stroke="#000" stroke-opacity=".28"/>
+  <circle cx="11" cy="11" r="2.6" fill="#000" fill-opacity=".45"/>
+  <rect x="8" y="87" width="4" height="4" fill="#000" fill-opacity=".4"/>
+  <rect x="84" y="87" width="4" height="4" fill="#000" fill-opacity=".4"/>
+</svg>
